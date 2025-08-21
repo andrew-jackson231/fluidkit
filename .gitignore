@@ -135,7 +135,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -216,3 +215,5 @@ src/
 sse.md
 doc.py
 project_docs.md
+config.bat
+node_modules
